@@ -1,0 +1,39 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv
+ENV/
+
+# IDE configurations
+.idea/
+.vscode/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+
+# Log files
+*.log
+
+# Example files (temporary development artifacts)
+example_task*.py
+
+# Generated visualization files
+*.png
